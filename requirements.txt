@@ -1,0 +1,4 @@
+prometheus_client==0.22.1
+python-dateutil==2.9.0.post0
+python-dotenv==1.1.1
+requests==2.32.4
